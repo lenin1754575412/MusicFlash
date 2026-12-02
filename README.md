@@ -1,0 +1,4 @@
+# MusicFlash 1.0.0 — prototipo Expo
+En PowerShell, dentro de esta carpeta: `npm install`, `npx expo install --fix`, `npx expo start`. Para APK: `npx eas-cli@latest login`, `npx eas-cli@latest build --platform android --profile preview`. Se requiere cuenta Expo. No se incluye APK compilado.
+
+Incluye búsqueda y streaming Audius, letras LRCLIB cuando estén disponibles y autorizadas, video por URL directa autorizada, favoritos, playlists y almacenamiento local. Descarga solo si el proveedor entrega una URL autorizada (el esquema de descarga debe adaptarse al proveedor real; no se garantiza que Audius entregue ese campo). No incluye catálogo Spotify, búsqueda automática de videoclips, cuentas remotas, Neon ni sincronización entre dispositivos. Verificar licencias antes de publicar. Sin anuncios propios. No se ha ejecutado npm ni probado en dispositivo; ajustar versiones con expo install --fix y comprobar servicios externos antes de distribuir.

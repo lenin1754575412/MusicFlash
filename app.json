@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "MusicFlash",
+    "slug": "musicflash",
+    "version": "1.0.0",
+    "android": {
+      "package": "com.musicflash.player"
+    },
+    "plugins": [
+      [
+        "expo-audio",
+        {
+          "enableBackgroundPlayback": true
+        }
+      ],
+      "expo-video",
+      "expo-image",
+      "expo-web-browser"
+    ],
+    "ios": {
+      "bundleIdentifier": "com.musicflash.player",
+      "infoPlist": {
+        "UIBackgroundModes": [
+          "audio"
+        ]
+      }
+    },
+    "scheme": "musicflash"
+  }
+}

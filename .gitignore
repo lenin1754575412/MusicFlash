@@ -1,0 +1,12 @@
+node_modules/
+.expo/
+.env
+.env.*
+dist/
+*.backup
+*.apk
+*.aab
+*.jks
+*.keystore
+*.p8
+*.p12
